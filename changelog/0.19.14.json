@@ -1,0 +1,17 @@
+{
+  "version": "0.19.14",
+  "date": "2026-11-29",
+  "summary": "Closing the launcher window now keeps it running in the tray, so you stay counted as online. Quit from the tray icon.",
+  "changes": [
+    {
+      "type": "launcher",
+      "title": "The launcher keeps running in the background by default",
+      "points": [
+        "Closing the window hides the launcher in the system tray instead of quitting it. Right-click the tray icon and pick Quit to close it fully.",
+        "While it runs in the tray you still count in the \"Online\" number at the top.",
+        "Prefer the old way? Turn off \"Keep running in the background\" in Settings."
+      ]
+    }
+  ],
+  "previous": []
+}
