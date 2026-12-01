@@ -1,0 +1,32 @@
+{
+  "version": "0.20.14",
+  "date": "2026-12-01",
+  "summary": "Play several Minecraft games at once, each with its own account. Switching accounts in the launcher or in game no longer changes your other games.",
+  "changes": [
+    {
+      "type": "launcher",
+      "title": "Run several games at the same time",
+      "points": [
+        "LAUNCH stays available while a game is open, so you can start a second game (for example with an alt account) next to your main one.",
+        "Every open game is listed under LAUNCH with the account it plays as and its own STOP button.",
+        "With two or more games open, each line in the log says which account it came from."
+      ]
+    },
+    {
+      "type": "launcher",
+      "title": "Accounts stay with their game",
+      "points": [
+        "Switching accounts in the launcher now only picks the account for your next launch. Games already open keep theirs.",
+        "Switching accounts on a game's title screen only switches that game. The launcher keeps the account you picked there."
+      ]
+    },
+    {
+      "type": "yazanaki",
+      "title": "The in-game account switcher works with several games open",
+      "points": [
+        "Each game tells the launcher which game is asking, so only that one switches."
+      ]
+    }
+  ],
+  "previous": []
+}
