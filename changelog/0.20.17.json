@@ -1,0 +1,25 @@
+{
+  "version": "0.20.17",
+  "date": "2026-12-08",
+  "summary": "A cleaner Add mods page: filter by several categories at once, pick exactly which version to install, and see the mods it needs before installing.",
+  "changes": [
+    {
+      "type": "launcher",
+      "title": "New Add mods page",
+      "points": [
+        "Each mod shows its icon, author, loader, categories, downloads and when it was last updated, with View and Install buttons.",
+        "A side panel shows which instance the mods go to, category buttons (pick as many as you like, View more for the rest) and Client / Server filters.",
+        "View opens the mod's full info without leaving the page."
+      ]
+    },
+    {
+      "type": "launcher",
+      "title": "Choose the version to install",
+      "points": [
+        "Install lists every version that works with your instance, newest first, with the recommended one picked. Show incompatible lists the rest.",
+        "Before installing you see the mods it needs, and which you already have. An installed mod can switch to another version the same way."
+      ]
+    }
+  ],
+  "previous": []
+}
