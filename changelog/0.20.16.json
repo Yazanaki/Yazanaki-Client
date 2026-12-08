@@ -1,0 +1,64 @@
+{
+  "version": "0.20.16",
+  "date": "2026-12-08",
+  "summary": "Mods no longer update on their own, so an update can't break your other mods: you choose when to update. Click any mod for its full info, and filter the Modrinth browser by category.",
+  "changes": [
+    {
+      "type": "launcher",
+      "title": "Mod updates are now manual",
+      "points": [
+        "Mods in an instance are never updated automatically anymore, so a new version of one mod can't stop it working with the others.",
+        "When a newer version is out, the mod shows an \"Update to …\" button, and \"Update all\" updates them in one go. \"Check for updates\" looks again.",
+        "Missing Yazanaki mods are still installed when you launch; they just aren't updated without you."
+      ]
+    },
+    {
+      "type": "launcher",
+      "title": "Mod info popup",
+      "points": [
+        "Click a mod in an instance to see its description, author, version, supported Minecraft versions and loaders, dependencies, downloads, license, links and file size.",
+        "You can update, disable or remove the mod from the popup."
+      ]
+    },
+    {
+      "type": "launcher",
+      "title": "Modrinth browser",
+      "points": [
+        "Filter mods by Modrinth's own categories (Optimization, Utility, Adventure and more).",
+        "\"Browse Modrinth\" is now Modrinth green."
+      ]
+    }
+  ],
+  "previous": [
+    {
+      "version": "0.20.15",
+      "date": "2026-12-07",
+      "summary": "A new Account window in the account menu, rounded-square player heads, and an easier offline sign-up: the code screen shows where the code went, and you can fix a mistyped email.",
+      "changes": [
+        {
+          "type": "launcher",
+          "title": "Account window",
+          "points": [
+            "New \"Account\" button in the account menu shows your skin head, name, account type and UUID (with a Copy button).",
+            "Offline accounts can change their name or skin from there, and every account can log out."
+          ]
+        },
+        {
+          "type": "launcher",
+          "title": "Player heads are rounded squares",
+          "points": [
+            "Skin heads on the account button and in the account switcher are rounded squares instead of circles."
+          ]
+        },
+        {
+          "type": "launcher",
+          "title": "Offline sign-up: fix a wrong email",
+          "points": [
+            "The code screen shows the email the code was sent to and reminds you to check your spam or junk folder.",
+            "New \"Wrong email? Start over\" link takes you back to the sign-up form so you can correct the address. You no longer have to wait 24 hours to sign up again on the same PC."
+          ]
+        }
+      ]
+    }
+  ]
+}
