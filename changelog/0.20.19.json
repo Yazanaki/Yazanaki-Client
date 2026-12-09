@@ -1,0 +1,23 @@
+{
+  "version": "0.20.19",
+  "date": "2026-12-09",
+  "summary": "The launcher now updates itself as soon as you open it, and an old test build of the Yazanaki mod can no longer hide a newer one.",
+  "changes": [
+    {
+      "type": "launcher",
+      "title": "Updates install when you open the launcher",
+      "points": [
+        "If a new version is out when you open the launcher, it downloads and installs it right away, shows the progress, and restarts on its own.",
+        "If a game is already running it waits and shows the Restart to update button instead, like before."
+      ]
+    },
+    {
+      "type": "launcher",
+      "title": "Old test mods are set aside",
+      "points": [
+        "A test build of the Yazanaki mod in an instance's yazanaki/dev folder that is older than the built-in mod is renamed to .outdated and no longer loads."
+      ]
+    }
+  ],
+  "previous": []
+}
