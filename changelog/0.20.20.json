@@ -1,0 +1,16 @@
+{
+  "version": "0.20.20",
+  "date": "2026-12-09",
+  "summary": "Updates now download before the launcher opens, so it always opens on the newest version.",
+  "changes": [
+    {
+      "type": "launcher",
+      "title": "The launcher opens already up to date",
+      "points": [
+        "When you open the launcher, a small window checks for an update first. If there is one, it downloads and installs it, and the launcher then opens on the new version.",
+        "With no update, or a slow connection, the launcher opens straight away like before."
+      ]
+    }
+  ],
+  "previous": []
+}
