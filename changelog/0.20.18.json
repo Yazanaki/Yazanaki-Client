@@ -1,0 +1,17 @@
+{
+  "version": "0.20.18",
+  "date": "2026-12-09",
+  "summary": "Buttons that other mods add to the title screen, like Flashback's, now show on the Yazanaki title screen as small buttons with the mod's icon.",
+  "changes": [
+    {
+      "type": "yazanaki",
+      "title": "Other mods' title screen buttons",
+      "points": [
+        "Mods such as Flashback and Mocap that add a button to Minecraft's title screen get a small button with their icon at the bottom middle of the Yazanaki title screen.",
+        "Hover it to see what it is; clicking it does the same as the mod's own button.",
+        "Works for any mod, no setup needed."
+      ]
+    }
+  ],
+  "previous": []
+}
