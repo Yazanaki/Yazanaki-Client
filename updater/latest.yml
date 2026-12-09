@@ -1,8 +1,8 @@
-version: 0.20.17
+version: 0.20.18
 files:
-  - url: https://github.com/Yazanaki/Yazanaki-Client/releases/download/v0.20.17/Yazanaki-Client-Setup.exe
-    sha512: 94Psui1uwnrfHXGKuhxwDCc7iKhW45G2gfGDzV8VlJOMoZHfwvNkN0IX9EEpQuvEqFhYZcy5eBWf87EyOljfXw==
-path: https://github.com/Yazanaki/Yazanaki-Client/releases/download/v0.20.17/Yazanaki-Client-Setup.exe
-sha512: 94Psui1uwnrfHXGKuhxwDCc7iKhW45G2gfGDzV8VlJOMoZHfwvNkN0IX9EEpQuvEqFhYZcy5eBWf87EyOljfXw==
-releaseDate: '2026-12-08T19:15:13.634Z'
-yazanakiSignature: pMdtRvZkzTZ3Bahm483P2RRCo+tUxkCCRBO9rsliAicYQ9IH0zCNI3Uf1QUTm86DsPEd6Oa0vi99ur1UTL0eAw==
+  - url: https://github.com/Yazanaki/Yazanaki-Client/releases/download/v0.20.18/Yazanaki-Client-Setup.exe
+    sha512: f4qZqAo5GaNmBysas1O55/TjTf9pkSZRi1UvIaVFZrNB00YI3f78833erpDpbm0zDErTlW7RNAawiQt4kmJY6A==
+path: https://github.com/Yazanaki/Yazanaki-Client/releases/download/v0.20.18/Yazanaki-Client-Setup.exe
+sha512: f4qZqAo5GaNmBysas1O55/TjTf9pkSZRi1UvIaVFZrNB00YI3f78833erpDpbm0zDErTlW7RNAawiQt4kmJY6A==
+releaseDate: '2026-12-09T02:43:59.858Z'
+yazanakiSignature: aOLUEyY5tlteyVDxV5VBKKvfMwVKWpmgZeKR+JhtjnufG2n4QAaQsS/gNTvW1eKbaWDFAfF8LLxWCR205WApDg==
