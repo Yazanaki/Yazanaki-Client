@@ -1,0 +1,17 @@
+{
+  "version": "0.20.21",
+  "date": "2026-12-18",
+  "summary": "Home now shows the Yazanaki Stock Market: the live YZNK share price with a chart.",
+  "changes": [
+    {
+      "type": "launcher",
+      "title": "Yazanaki Stock Market on Home",
+      "points": [
+        "The empty space on the right of Home now shows YZNK, the Yazanaki Empire stock: its share price, the 24 hour change, a price chart and how many shares are held and for sale. Hover the chart to see the price at any point.",
+        "With more than one server trading, tabs switch which server's money the price is shown in.",
+        "Buying and selling still happens with /stock in Discord."
+      ]
+    }
+  ],
+  "previous": []
+}
