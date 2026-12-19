@@ -1,0 +1,18 @@
+{
+  "version": "0.20.22",
+  "date": "2026-12-18",
+  "summary": "New Performance Scan: it watches your game for a few seconds and tells you what to change for more FPS.",
+  "changes": [
+    {
+      "type": "yazanaki",
+      "title": "Performance Scan",
+      "points": [
+        "Right Shift > Utility > Performance Scan > Run scan (or /yazanaki perf). Play normally for 30 seconds, ideally where it lags.",
+        "It measures your FPS, 1% lows, stutters, memory clean-ups, particles and entities, and checks your video settings, RAM and mods.",
+        "Then it lists what to change in chat, most important first, with a full report you can open in one click.",
+        "It only looks: it changes none of your settings."
+      ]
+    }
+  ],
+  "previous": []
+}
