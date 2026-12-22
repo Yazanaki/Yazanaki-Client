@@ -1,0 +1,25 @@
+{
+  "version": "0.20.23",
+  "date": "2026-12-19",
+  "summary": "The Performance Scan now shows what causes your stutters, and ZGC gets its full RAM from the start for steadier FPS.",
+  "changes": [
+    {
+      "type": "yazanaki",
+      "title": "Performance Scan finds the cause of stutters",
+      "points": [
+        "While it runs, the scan looks at what the game is doing every 5 ms. The report shows which mod or part of the game takes your frame time, and what was running during each stutter.",
+        "It counts the times Java made the game wait for memory, the real cause of many hitches with ZGC.",
+        "It also runs quietly in the background: every 5 minutes of play is profiled into a report in .minecraft/yazanaki/perf and in latest.log, so slowdowns can be found without running anything. Turn it off with \"Log performance every session\".",
+        "It no longer calls memory \"almost full\" just because it filled up between clean-ups, which is normal, and it no longer counts ZGC's background work as pauses."
+      ]
+    },
+    {
+      "type": "performance",
+      "title": "Steadier FPS with ZGC",
+      "points": [
+        "With optimized Java on, the game gets all of its RAM from the start instead of growing it during play, which could hitch."
+      ]
+    }
+  ],
+  "previous": []
+}
