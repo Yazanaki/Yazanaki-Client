@@ -1,0 +1,17 @@
+{
+  "version": "0.20.36",
+  "date": "2026-12-23",
+  "summary": "Fixes a stutter about once a second caused by the background performance log.",
+  "changes": [
+    {
+      "type": "yazanaki",
+      "title": "No more stutter from the performance log",
+      "points": [
+        "The performance log read your CPU use once a second on the game's main thread, and on Windows that read can freeze the game for up to a quarter of a second. It now reads it in the background.",
+        "Reports now only count what the game does while you play, not while chat, a menu or another window is open.",
+        "The particle count in reports is fixed."
+      ]
+    }
+  ],
+  "previous": []
+}
