@@ -1,0 +1,67 @@
+{
+  "version": "0.20.30",
+  "date": "2026-12-22",
+  "summary": "Minecraft 26.4 is here: you can now play 26.4 and 26.4.1 with the Yazanaki mod and all the usual client mods.",
+  "changes": [
+    {
+      "type": "yazanaki",
+      "title": "The Yazanaki mod runs on Minecraft 26.4 and 26.4.1",
+      "points": [
+        "Create a 26.4 or 26.4.1 instance with the Yazanaki edition and everything comes with it, including the DonutSMP Community API mod."
+      ]
+    },
+    {
+      "type": "mods",
+      "title": "Client mods install on 26.4",
+      "points": [
+        "Sodium, Iris, Lithium, Fabric API and the other bundled mods install on 26.4. On 26.4.1, Krypton and MoreCulling are skipped until they release a 26.4.1 build."
+      ]
+    }
+  ],
+  "previous": [
+    {
+      "version": "0.20.29",
+      "date": "2026-12-22",
+      "summary": "Your settings now follow you to every instance and Minecraft version, so a new instance starts with your keybinds, video settings and Yazanaki mod setup.",
+      "changes": [
+        {
+          "type": "launcher",
+          "title": "Settings are remembered across all your instances",
+          "points": [
+            "Your Minecraft options (keybinds, video, sound, FOV and the rest) and your Yazanaki mod settings are saved when a game closes and loaded into whichever instance or version you play next.",
+            "Change a setting anywhere and every instance picks it up on its next launch."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.20.27",
+      "date": "2026-12-22",
+      "summary": "Fixed the DonutSMP Community API mod failing to sign in on Minecraft 26.3 and newer.",
+      "changes": [
+        {
+          "type": "yazanaki",
+          "title": "DonutSMP Community API sign-in works on Minecraft 26.3 and newer",
+          "points": [
+            "The built-in DonutSMP Community API mod could crash when signing in on 26.3 and 26.4, because Minecraft changed the account call it used. It now works on every version from 26.1 up."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.20.24",
+      "date": "2026-12-22",
+      "summary": "The DonutSMP Community API mod now comes built into the Yazanaki mod, so your DonutSMP balance counts toward the Empire total.",
+      "changes": [
+        {
+          "type": "yazanaki",
+          "title": "DonutSMP Community API mod comes with every Yazanaki instance",
+          "points": [
+            "On Minecraft 26.1 and newer, the public DonutSMP Community API mod now comes inside the Yazanaki mod, so every Yazanaki instance has it with nothing to install. Vanilla instances are not touched.",
+            "The old DonutSMP Stats module is gone, so nothing is reported twice."
+          ]
+        }
+      ]
+    }
+  ]
+}
