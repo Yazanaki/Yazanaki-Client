@@ -1,0 +1,15 @@
+{
+  "version": "0.20.37",
+  "date": "2026-12-23",
+  "summary": "The built-in DonutSMP Community API mod now has its server address, so it starts reporting.",
+  "changes": [
+    {
+      "type": "yazanaki",
+      "title": "DonutSMP Community API mod connected",
+      "points": [
+        "The built-in DonutSMP Community API mod had no server address yet, so it reported nothing. It now talks to https://donutapi.bald.host."
+      ]
+    }
+  ],
+  "previous": []
+}
