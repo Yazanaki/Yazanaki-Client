@@ -1,0 +1,16 @@
+{
+  "version": "0.20.38",
+  "date": "2026-12-23",
+  "summary": "The built-in DonutSMP Community API mod now reads DonutSMP payments and your sidebar stats.",
+  "changes": [
+    {
+      "type": "yazanaki",
+      "title": "DonutSMP Community API mod reads the real DonutSMP wording",
+      "points": [
+        "DonutSMP writes money with a space (\"$ 1B\"), which the mod did not recognise, so no payments were reported. It does now.",
+        "DonutSMP's sidebar shows only icons, so shards, kills, deaths and playtime were never read. They are now."
+      ]
+    }
+  ],
+  "previous": []
+}
