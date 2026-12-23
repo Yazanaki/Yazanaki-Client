@@ -1,0 +1,45 @@
+{
+  "version": "0.21.39",
+  "date": "2026-12-23",
+  "summary": "The full map now works more like JourneyMap: right-click anywhere for options, and the scroll wheel zooms toward your mouse.",
+  "changes": [
+    {
+      "type": "yazanaki",
+      "title": "Full map: right-click menus, zoom toward the mouse, a cleaner player arrow",
+      "points": [
+        "Right-click anywhere on the full map to add a waypoint, copy the coordinates, share them in chat, center the map there or teleport (where the server allows it).",
+        "Clicking a waypoint opens a menu to edit, center, copy, share, hide, teleport to or remove it. Right-drag still moves it.",
+        "The scroll wheel zooms toward the mouse instead of the middle of the map.",
+        "Hovering a player or mob on the full map shows their name and how far away they are.",
+        "Your own marker is now a small white arrow, and a short how-to hint shows the first time you open the full map.",
+        "Cave view now starts off on new installs. Turn it on in the map settings or with its key."
+      ]
+    }
+  ],
+  "previous": [
+    {
+      "version": "0.21.38",
+      "date": "2026-12-23",
+      "summary": "Empire alerts: officers can now send Tactical, Operational, Emergency and Administrative alerts that show up in the launcher and in game.",
+      "changes": [
+        {
+          "type": "launcher",
+          "title": "Empire alerts in the launcher",
+          "points": [
+            "Signed-in members see live alerts as cards in the top-right corner, coloured by level. The × hides one.",
+            "Emergency alerts also pop a Windows notification, and so does any alert while the launcher is minimised."
+          ]
+        },
+        {
+          "type": "yazanaki",
+          "title": "Empire alerts and new pop-ups in game",
+          "points": [
+            "New alerts show as a card in the bottom-right corner next to the hotbar.",
+            "Every pop-up from the mod (alerts, Pings, account switching, chat alerts) now uses these cards in the client font instead of the vanilla toast.",
+            "The client font stays sharp at GUI scale 7 and 8 (4K) too."
+          ]
+        }
+      ]
+    }
+  ]
+}
