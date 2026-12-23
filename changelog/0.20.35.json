@@ -1,0 +1,49 @@
+{
+  "version": "0.20.35",
+  "date": "2026-12-23",
+  "summary": "The background performance log now saves a report even when you leave a server early.",
+  "changes": [
+    {
+      "type": "yazanaki",
+      "title": "Background performance log saves short sessions",
+      "points": [
+        "Leaving a server after at least a minute of play now saves that part of the profile instead of dropping it.",
+        "latest.log says every minute how much has been measured, and how long menus, chat or alt-tab paused it."
+      ]
+    }
+  ],
+  "previous": [
+    {
+      "version": "0.20.34",
+      "date": "2026-12-23",
+      "summary": "The mod browser's category filters now each have a symbol.",
+      "changes": [
+        {
+          "type": "launcher",
+          "title": "Every mod category in Add mods has its own symbol",
+          "points": [
+            "Adventure, Economy, Magic, Storage and the rest show a small icon before the name, which turns green with the filter when it is on.",
+            "The filter buttons are slimmer, and the last one is centered when it sits alone.",
+            "Game Mechanics is now called Mechanics."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.20.32",
+      "date": "2026-12-23",
+      "summary": "Your server list, resource packs, shader packs and the settings of all your mods now carry over to every instance too, not only Minecraft and Yazanaki settings.",
+      "changes": [
+        {
+          "type": "mods",
+          "title": "Mod settings, servers, resource packs and shaders follow you to every instance",
+          "points": [
+            "Settings of mods you add from Modrinth or by hand are saved when a game closes and loaded into whichever instance you play next, the same way your Minecraft and Yazanaki settings already are.",
+            "Resource packs and shader packs you add to one instance show up in every other instance too.",
+            "Servers you add to your multiplayer list are there in every instance."
+          ]
+        }
+      ]
+    }
+  ]
+}
