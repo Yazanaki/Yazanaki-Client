@@ -1,0 +1,66 @@
+{
+  "version": "0.24.41",
+  "date": "2026-12-25",
+  "summary": "New: Horizon instances. Horizon is Minecraft 26.4.1 rewritten in Rust for much better performance, and the Yazanaki mods run on it too.",
+  "changes": [
+    {
+      "type": "launcher",
+      "title": "Horizon instances",
+      "points": [
+        "Pick Horizon when you make a new instance: the launcher downloads and checks Horizon, prepares it and starts it with your account.",
+        "Fabric and Java mods do not run on Horizon; the Yazanaki mods come built in instead."
+      ]
+    },
+    {
+      "type": "yazanaki",
+      "title": "Yazanaki mods on Horizon",
+      "points": [
+        "Right Shift opens the HUD editor and the Yazanaki mods menu, as in the normal instance.",
+        "HUD mods, zoom, freelook, crosshair, block outline, chunk borders, hitboxes, item physics, TNT timer and more visual mods.",
+        "Chat stacking, Nick Hider, Totem Pop Counter, Hotbar Keys, Enchant Display, Shulker Preview, Kill Sounds and Sound Mixer.",
+        "A minimap and waypoints: N saves one where you stand, M hides them, Delete removes the nearest, and dying saves a death point."
+      ]
+    }
+  ],
+  "previous": [
+    {
+      "version": "0.23.40",
+      "date": "2026-12-24",
+      "summary": "Every mod in the in-game mod menu now has its own clean icon instead of a Minecraft item.",
+      "changes": [
+        {
+          "type": "yazanaki",
+          "title": "New icons for every mod in the mod menu",
+          "points": [
+            "Each built-in mod has its own simple line icon, drawn for Yazanaki, in place of the Minecraft item it used before.",
+            "Icons are white, and turn gold when the mod is on."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "0.23.39",
+      "date": "2026-12-24",
+      "summary": "Empire operations: Military, Council and Royalty can plan operations on the Empire tab, members join them, and everyone involved gets an alert when one starts.",
+      "changes": [
+        {
+          "type": "launcher",
+          "title": "Empire operations on the Empire tab",
+          "points": [
+            "See the live and upcoming operations meant for you, and join or leave them.",
+            "Military, Council and Royalty can create one: name, plan, who it is for, which server, when it starts and how long it lasts.",
+            "The leader, or Council and Royalty, can end an operation early."
+          ]
+        },
+        {
+          "type": "yazanaki",
+          "title": "Operation alerts in game",
+          "points": [
+            "When an operation starts, members get an \"Operation started\" alert.",
+            "For an operation on one server, the alert goes to members of that server's branch Discord, and to anyone playing on that server."
+          ]
+        }
+      ]
+    }
+  ]
+}
