@@ -1,0 +1,37 @@
+{
+  "version": "0.24.42",
+  "date": "2026-12-25",
+  "summary": "Horizon now feels like Yazanaki: our title screen, your settings, cosmetics and the Empire mods come along.",
+  "changes": [
+    {
+      "type": "yazanaki",
+      "title": "The full Yazanaki experience on Horizon",
+      "points": [
+        "The Yazanaki title screen, and Yazanaki Mods in place of Horizon Settings. Most of Horizon's own extras are in that menu now.",
+        "Your mod settings, Minecraft options and server waypoints carry over from your normal instances and back.",
+        "Clan Nametags, Clan Glow, Ally Protection and Empire alerts for members.",
+        "The line icons, the list view, sorting and favourites in the mods menu.",
+        "The minimap is much lighter on your computer.",
+        "Fullbright also works on servers, where Horizon turns its own off. Some servers do not allow fullbright, so check their rules."
+      ]
+    },
+    {
+      "type": "yazanaki",
+      "title": "Every Yazanaki mod on Horizon, with all its settings",
+      "points": [
+        "The HUD mods, minimap and full map, waypoints, pings, chat, nametags, inventory and visual mods have the same settings as in your normal instances.",
+        "New on Horizon: Rewind, PvP Stats, Pack and Shader Display, Debug Overlay, Screenshot Helper and Performance Scan.",
+        "The Settings tab: menu size, hotbar size, streamer mode, asking before you disconnect, frame rate limits, and every mod key in one list.",
+        "F3+B and F3+G switch the Yazanaki Hitboxes and Chunk Borders."
+      ]
+    },
+    {
+      "type": "cosmetics",
+      "title": "Cosmetics on Horizon",
+      "points": [
+        "Cloaks (animated and cloth ones too), hats, wings and back items show on you and other players."
+      ]
+    }
+  ],
+  "previous": []
+}
